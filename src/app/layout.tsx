@@ -25,7 +25,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased `}
+        cz-shortcut-listen="true"
+        data-new-gr-c-s-check-loaded="14.1254.0"
+        data-gr-ext-installed=""
       >
         {children}
       </body>
